@@ -1,0 +1,53 @@
+ANUBİS Sınav 1.0.0 · Windows x64
+Üçüncü taraf yazılımlar ve lisanslar
+
+Bu bileşenler kendi lisanslarıyla sunulur. ANUBİS için belirlenen kullanım
+koşulları aşağıdaki bileşenlerin lisanslarının verdiği hakları sınırlamaz.
+
+Qt 6.8.3, PySide6 6.8.3 (Essentials) ve Shiboken6 6.8.3
+© The Qt Company Ltd. ve katkıda bulunanlar
+GNU Lesser General Public License sürüm 3 (LGPLv3).
+Bu uygulama Qt kütüphanelerini dinamik olarak yükler. Kütüphaneleri
+değiştirebilir, uyumlu bir sürümle değiştirilmiş olarak çalıştırabilir ve
+bu değişikliklerde hata ayıklamak için tersine mühendislik yapabilirsiniz.
+Kurulum klasöründe licenses/LGPL-3.0-only.txt ve licenses/GPL-3.0-only.txt
+lisans metinlerini içerir. Ek bildirimler licenses/Qt-Third-Party.txt
+dosyasındadır. Bu ürün Independent JPEG Group tarafından geliştirilen
+yazılımları içerir (This software is based in part on the work of
+the Independent JPEG Group). Kütüphaneler runtime/Lib/site-packages altında
+PySide6 ve shiboken6 klasörlerindedir. Uygulama kapalıyken uyumlu DLL ve
+bağlayıcıları aynı dosya adlarıyla bu klasörlere yerleştirebilirsiniz.
+
+İlgili kaynak arşivi ANUBIS-1.0.0-win-x64-r6-Qt-sources.zip
+https://download.qt.io/archive/qt/6.8/6.8.3/submodules/
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.8.3-src/
+https://doc.qt.io/qt-6.8/licenses-used-in-qt.html
+https://doc.qt.io/qtforpython-6.8/licenses.html
+
+Python 3.12 · Python Software Foundation ve katkıda bulunanlar
+Python lisansı runtime/LICENSE.txt içindedir. Diğer bildirimler licenses
+klasöründe Expat.txt, libffi.txt, OpenSSL.txt ve zlib.txt dosyalarındadır.
+Microsoft Visual C++ v14 x64 çalışma zamanı bu pakete dahil değildir.
+Windows'ta kurulu bileşen kullanılır. Gerekirse Microsoft'tan edinin.
+https://aka.ms/vc14/vc_redist.x64.exe
+
+Aşağıdaki dosya yolları runtime/Lib/site-packages klasörüne göredir.
+Sürüm numaralı .dist-info klasörleri özgün lisans bildirimlerini içerir.
+
+• pypdfium2 5.16.1 · Apache-2.0 veya BSD-3-Clause
+  PDFium 161.0.8216.0 · BSD tarzı lisans ve bileşen lisansları
+  pypdfium2-5.16.1.dist-info/licenses/LICENSES ve BUILD_LICENSES
+• NumPy 2.5.4 · BSD ve bileşen lisansları (OpenBLAS, LAPACK, GCC istisnası)
+  numpy-2.5.4.dist-info/licenses
+  Windows paketinde _multiarray_umath ve _pocketfft_umath modüllerinin
+  çalışma zamanı bağlantısı sistemdeki msvcp140.dll için düzenlenmiştir.
+• OpenCV 4.11.0.86 · Apache-2.0, Python paketleyicisi MIT
+  cv2/LICENSE.txt ve cv2/LICENSE-3RD-PARTY.txt
+• Pillow 13.0.0 · MIT-CMU ve bileşen lisansları
+  pillow-13.0.0.dist-info/licenses
+• ReportLab 4.4.3 · BSD, reportlab-4.4.3.dist-info/licenses
+  Bitstream Vera · reportlab/fonts/bitstream-vera-license.txt
+• openpyxl 3.1.5 · MIT, openpyxl-3.1.5.dist-info/LICENCE.rst
+• et_xmlfile 2.0.0 · MIT, et_xmlfile-2.0.0.dist-info/LICENCE.rst ve LICENCE.python
+• charset-normalizer 3.5.2 · MIT, charset_normalizer-3.5.2.dist-info/licenses
+• packaging 26.3 · Apache-2.0 veya BSD-2-Clause, packaging-26.3.dist-info/licenses

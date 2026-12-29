@@ -1,0 +1,45 @@
+ANUBİS Sınav • Akademik Kullanım Lisans Sözleşmesi
+Yazılım sürümü 1.0.0 • Sözleşme sürümü 1.0
+
+Geliştiren ve lisans veren Adil Koray YILDIZ
+© 2027 Adil Koray YILDIZ
+
+1. Ücretsiz akademik kullanım
+
+Adil Koray YILDIZ, bu koşulları kabul eden akademisyenlere ANUBİS’in bu sürümünü olağan eğitim, öğretim, sınav değerlendirme ve ticari olmayan akademik araştırma görevlerinde ücretsiz kullanma izni verir. İzin dünya çapında, süre sınırı olmadan, münhasır olmayan ve devredilemeyen bir kullanım iznidir. Kayıt, üyelik veya etkinleştirme gerekmez.
+
+Devlet ve vakıf üniversitelerinde çalışan akademisyenler bu izinden yararlanabilir. Akademisyenin maaş alması veya üniversitenin öğrenim ücreti alması tek başına ticari kullanım sayılmaz. Bir öğretim üyesinin kendi dersinin sınavını değerlendirmesi ücretsizdir.
+
+2. Kurulum ve paylaşım
+
+Akademisyen, resmî dağıtım kanalından edindiği programı kullandığı bilgisayarlara kurabilir. İzin, kurma, çalıştırma, görüntüleme, saklama ve yedekleme için gerekli kopyaları oluşturmayı kapsar. Kurumun teknik personeli bu işlemleri yetkili akademisyenler adına yapabilir. Bu izin kuruma bağımsız bir sınav hizmeti sunma hakkı vermez.
+
+Resmî indirme bağlantısını paylaşabilirsiniz. Kanundan veya üçüncü taraf lisanslarından doğan haklar saklı kalmak üzere, kurulum dosyasını yeniden yayımlamak, yazılımı başkalarına dağıtmak veya başka bir ürüne dahil etmek için önceden yazılı izin gerekir.
+
+3. Ticari kullanım
+
+Her türlü ticari kullanım için Adil Koray YILDIZ’ın önceden yazılı izni gerekir. Ücret karşılığında başkalarının sınavlarını okumak, ticari bir sınav merkezinde kullanmak, yazılımı satmak, kiralamak veya ücretli bir ürün ya da hizmetle birlikte sunmak bu kapsamdadır. Programın ücretsiz indirilmesi ticari kullanım izni vermez.
+
+Ticari izin, izin verilen kişi veya kurumu, kullanım amacını, kapsamını, süreyi ve varsa ücreti belirten ayrı bir yazılı belgeyle düzenlenir. Bu sözleşmeyi kabul etmek ticari izin yerine geçmez.
+
+4. Kaynak kodu ve haklar
+
+ANUBİS kapalı kaynaklıdır. Bu sözleşme kaynak koduna erişim, mali hak devri veya alt lisans verme hakkı sağlamaz. ANUBİS’e ait ad, geliştirici ve telif bildirimleri korunur. Kanunun izin verdiği hâller dışında yazılımı değiştirmek, uyarlamak veya kaynak kodunu çıkarmak için önceden yazılı izin gerekir.
+
+Hukuka uygun kullanım, hata düzeltme, gerekli yedekleme, programın işleyişini inceleme ve birlikte işlerlik için kanunun tanıdığı haklar saklıdır.
+
+5. Üçüncü taraf bileşenleri
+
+Üçüncü taraf bileşenleri kendi lisanslarına tabidir. Bu sözleşme, o lisanslarla tanınan hakları sınırlamaz. Özellikle LGPL kapsamındaki kütüphaneler değiştirilebilir, arayüzü uyumlu sürümlerle değiştirilebilir ve bu değişikliklerde hata ayıklama amacıyla tersine mühendislik yapılabilir. Ayrıntılar Hakkında bölümündeki Üçüncü taraf lisansları ekranında ve kurulum klasöründedir.
+
+6. Sınavlar, veriler ve sonuçlar
+
+Bu sözleşme, sınavlarınız, öğrenci kayıtlarınız veya ürettiğiniz sonuçlar üzerinde lisans verene hak tanımaz. Kullanıcı ve kurum, yetkileri doğrultusunda kişisel verileri korumalı, dosyalara erişimi sınırlamalı ve yedekleri güvenli saklamalıdır. İzin talebinde veya destek yazışmalarında öğrenci bilgisi ya da sınav dosyası göndermeyin.
+
+Optik okuma baskı ve tarama koşullarından etkilenebilir. Kullanıcı, sonuçları kesinleştirmeden önce kimlikleri, kitapçıkları, belirsiz işaretleri ve puanları denetlemelidir. Nihai akademik kararı yetkili kişi veya kurum verir.
+
+7. Sorumluluk ve kabul
+
+Hatasız çalışma, belirli bir doğruluk oranı, kesintisiz destek veya güncelleme taahhüt edilmez. Bu hüküm, kasıt ve ağır kusur dahil, kanunen sınırlandırılamayan sorumlulukları ve vazgeçilemeyen hakları etkilemez.
+
+Koşulları kabul etmiyorsanız kurulumu iptal edin. Kurum adına işlem yapan kişi gerekli yetkiye sahip olmalıdır. Kullanım bu izin kapsamı dışında kalıyorsa ilgili kullanım için önceden yazılı izin alın. Kullanımı dilediğiniz zaman sonlandırabilirsiniz. Yazılımı kaldırırken saklamanız gereken sınav kayıtlarını ve yedeklerinizi koruyun.
