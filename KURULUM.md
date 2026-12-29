@@ -1,28 +1,28 @@
 # Windows kurulum rehberi
 
-ANUBİS Sınav 1.0.0 R6 • Windows x64 • Sürüm adayı
+ANUBİS Sınav 1.0.0 R7 • Windows x64 • Sürüm adayı
 
 **Bu kurulum dosyası dijital olarak imzalanmamıştır.** Windows yayıncıyı doğrulayamayabilir. Önce dosyanın kaynağını ve aşağıdaki SHA-256 değerini kontrol edin. Emin değilseniz kurulumu durdurun.
 
 ## 1. Doğru dosyayı indirin
 
-[AdilKoray/anubis-sinav sürüm sayfasını açın](https://github.com/AdilKoray/anubis-sinav/releases/tag/v1.0.0-rc.6). Tarayıcıda adresin github.com/AdilKoray/anubis-sinav ile başladığını ve sürüm etiketinin **v1.0.0-rc.6** olduğunu kontrol edin. **Assets** bölümünden şu dosyayı seçin.
+[AdilKoray/anubis-sinav sürüm sayfasını açın](https://github.com/AdilKoray/anubis-sinav/releases/tag/v1.0.0-rc.7). Tarayıcıda adresin github.com/AdilKoray/anubis-sinav ile başladığını ve sürüm etiketinin **v1.0.0-rc.7** olduğunu kontrol edin. **Assets** bölümünden şu dosyayı seçin.
 
-`ANUBIS-1.0.0-win-x64-r6.msi`
+`ANUBIS-1.0.0-win-x64-r7.msi`
 
-**85,8 MB** (85.774.336 bayt). ZIP dosyaları kurulum için gerekmez. ANUBİS kendi Python ortamını içerir. Kullanmak için hesap açmanız veya çevrimiçi olmanız gerekmez.
+**85,8 MB** (85.798.912 bayt). ZIP dosyaları kurulum için gerekmez. ANUBİS kendi Python ortamını içerir. Kullanmak için hesap açmanız veya çevrimiçi olmanız gerekmez.
 
 ## 2. Dosyayı açmadan önce doğrulayın
 
 Dosya Gezgini’nde MSI dosyasının bulunduğu klasörü açın. Adres çubuğuna **powershell** yazıp Enter tuşuna basın. Açılan pencerede aşağıdaki komutu çalıştırın. Komut dosyayı açıp çalıştırmadan özetini hesaplar.
 
 ```powershell
-(Get-FileHash -LiteralPath '.\ANUBIS-1.0.0-win-x64-r6.msi' -Algorithm SHA256).Hash
+(Get-FileHash -LiteralPath '.\ANUBIS-1.0.0-win-x64-r7.msi' -Algorithm SHA256).Hash
 ```
 
-**R6 için beklenen SHA-256 değeri**
+**R7 için beklenen SHA-256 değeri**
 
-`E1C6B957AE9558B225D4D58B6C217D4465D352A3972CB8A2975B94227FF35104`
+`972244A6FB23D58BA17A106E7721B9D030AC824A7946C547BA20DDDD2FB9D2EF`
 
 Büyük ve küçük harf farkı önemsizdir. **64 karakterin tümü eşleşmelidir.** Fark varsa dosyayı çalıştırmayın. Resmî sayfadan yeniden indirin. Eşleşme, dosyanın burada belirtilen kopyayla aynı olduğunu gösterir. Yayıncının kimliğini veya dosyanın zararsız olduğunu tek başına kanıtlamaz.
 

@@ -4,13 +4,17 @@
 
 ANUBİS, akademisyenler için ücretsiz bir Windows uygulamasıdır. İnternet bağlantısı, üyelik veya etkinleştirme gerektirmez. Sınav kayıtları ve öğrenci sonuçları bilgisayarınızda kalır.
 
-**[Windows x64 için ANUBİS’i indir](https://github.com/AdilKoray/anubis-sinav/releases/download/v1.0.0-rc.6/ANUBIS-1.0.0-win-x64-r6.msi)** · [Sürüm notları ve diğer dosyalar](https://github.com/AdilKoray/anubis-sinav/releases/tag/v1.0.0-rc.6)
+**[Windows x64 için ANUBİS’i indir](https://github.com/AdilKoray/anubis-sinav/releases/download/v1.0.0-rc.7/ANUBIS-1.0.0-win-x64-r7.msi)** · [Sürüm notları ve diğer dosyalar](https://github.com/AdilKoray/anubis-sinav/releases/tag/v1.0.0-rc.7)
 
-**[Türkçe kurulum ve Windows güvenlik rehberi](KURULUM.md)** · [PDF indir](https://github.com/AdilKoray/anubis-sinav/releases/download/v1.0.0-rc.6/ANUBIS-Kurulum-Rehberi-1.0.0-R6.pdf)
+**[Türkçe kurulum ve Windows güvenlik rehberi](KURULUM.md)** · [PDF indir](https://github.com/AdilKoray/anubis-sinav/releases/download/v1.0.0-rc.7/ANUBIS-Kurulum-Rehberi-1.0.0-R7.pdf)
 
-**1.0.0 R6 sürüm adayı** · 85,8 MB · Türkçe
+**1.0.0 R7 sürüm adayı** · 85,8 MB · Türkçe
 
 Geliştiren **Adil Koray YILDIZ**
+
+## R7 ile gelen analiz raporları
+
+**Sınavlarım → Sınav analizi** ekranından **Özet PDF** veya **Ayrıntılı PDF** kaydedebilirsiniz. Öğrenme çıktısı hedefini rapor için değiştirebilirsiniz. Ayrıntılı rapor cevap anahtarını içerir.
 
 ## İlk sınavınızı hazırlayın
 
@@ -35,4 +39,4 @@ Geliştiren **Adil Koray YILDIZ**
 
 [Akademik kullanım lisansı](LICENSE.txt) kapsamında olağan akademik kullanım ücretsizdir. Ticari kullanım için Adil Koray YILDIZ’ın önceden yazılı izni gerekir. Programın resmî indirme bağlantısını paylaşabilirsiniz.
 
-ANUBİS kapalı kaynaklıdır. Bu depo kurulum ve kullanım bilgilerini içerir. [Üçüncü taraf bileşenlerinin](THIRD-PARTY.txt) lisansları kendi koşullarına tabidir. [Qt ve PySide kaynak arşivi](https://github.com/AdilKoray/anubis-sinav/releases/download/v1.0.0-rc.6/ANUBIS-1.0.0-win-x64-r6-Qt-sources.zip) ücretsizdir. Uygulamayı çalıştırmak için arşivi indirmeniz gerekmez.
+ANUBİS kapalı kaynaklıdır. Bu depo kurulum ve kullanım bilgilerini içerir. [Üçüncü taraf bileşenlerinin](THIRD-PARTY.txt) lisansları kendi koşullarına tabidir. [Qt ve PySide kaynak arşivi](https://github.com/AdilKoray/anubis-sinav/releases/download/v1.0.0-rc.7/ANUBIS-1.0.0-win-x64-r7-Qt-sources.zip) ücretsizdir. Uygulamayı çalıştırmak için arşivi indirmeniz gerekmez.

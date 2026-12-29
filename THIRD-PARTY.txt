@@ -18,7 +18,7 @@ the Independent JPEG Group). Kütüphaneler runtime/Lib/site-packages altında
 PySide6 ve shiboken6 klasörlerindedir. Uygulama kapalıyken uyumlu DLL ve
 bağlayıcıları aynı dosya adlarıyla bu klasörlere yerleştirebilirsiniz.
 
-İlgili kaynak arşivi ANUBIS-1.0.0-win-x64-r6-Qt-sources.zip
+İlgili kaynak arşivi ANUBIS-1.0.0-win-x64-r7-Qt-sources.zip
 https://download.qt.io/archive/qt/6.8/6.8.3/submodules/
 https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.8.3-src/
 https://doc.qt.io/qt-6.8/licenses-used-in-qt.html
